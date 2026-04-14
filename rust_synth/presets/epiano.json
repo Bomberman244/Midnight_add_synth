@@ -1,0 +1,24 @@
+{
+  "engine": {
+    "sines_spectral_shape": "Sine",
+    "thickness": 0.373,
+    "inharmonicity": 0.014,
+    "warp_mode": 0,
+    "warp_amount": 0.27,
+    "noise_level": 0.135,
+    "noise_color": 0.48,
+    "noise_type": 0,
+    "trans_level": 0.394,
+    "trans_decay": 0.425,
+    "trans_type": 2,
+    "attack": 0.021,
+    "decay": 0.33,
+    "sustain": 0.183,
+    "release": 0.259,
+    "decay_amount": 0.48,
+    "env_val": 1.0
+  },
+  "gain": -6.0,
+  "frequency": 440.0,
+  "use_midi": true
+}
